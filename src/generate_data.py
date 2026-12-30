@@ -199,12 +199,12 @@ def main() -> None:
     assert test["user_id"].isin(cold_ids).any()
     assert train["day"].max() < test["day"].min()
 
-    zones.to_csv(DATA_DIR / "zones.csv", index=False, encoding="utf-8")
-    users.to_csv(DATA_DIR / "users.csv", index=False, encoding="utf-8")
-    businesses.to_csv(DATA_DIR / "businesses.csv", index=False, encoding="utf-8")
-    publications.to_csv(DATA_DIR / "publications.csv", index=False, encoding="utf-8")
-    train.to_csv(DATA_DIR / "train_interactions.csv", index=False, encoding="utf-8")
-    test.to_csv(DATA_DIR / "test_interactions.csv", index=False, encoding="utf-8")
+    zones.to_csv(DATA_DIR / "zones.csv", index=False, encoding="utf-8", lineterminator="\n")
+    users.to_csv(DATA_DIR / "users.csv", index=False, encoding="utf-8", lineterminator="\n")
+    businesses.to_csv(DATA_DIR / "businesses.csv", index=False, encoding="utf-8", lineterminator="\n")
+    publications.to_csv(DATA_DIR / "publications.csv", index=False, encoding="utf-8", lineterminator="\n")
+    train.to_csv(DATA_DIR / "train_interactions.csv", index=False, encoding="utf-8", lineterminator="\n")
+    test.to_csv(DATA_DIR / "test_interactions.csv", index=False, encoding="utf-8", lineterminator="\n")
 
     print("City simulation done (seed=%d)." % SEED)
     print("  zones: %d | users: %d (new users from day %d: %d) | businesses: %d (%d small, %d large)" % (

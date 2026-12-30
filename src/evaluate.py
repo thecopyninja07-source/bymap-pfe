@@ -234,6 +234,7 @@ def main() -> None:
     TUNED_WEIGHTS_FILE.write_text(
         json.dumps({"weights": tuned_weights, "train_ndcg10": round(train_ndcg, 4)}, indent=2),
         encoding="utf-8",
+        newline="\n",
     )
     print("Tuned weights:", tuned_weights)
     print("Train NDCG@10 (tuned):", round(train_ndcg, 4))
@@ -310,7 +311,7 @@ def main() -> None:
         "methods": methods,
         "cost_of_fairness": curve,
     }
-    (RESULTS_DIR / "metrics.json").write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
+    (RESULTS_DIR / "metrics.json").write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
 
     rows = []
     for name, info in methods.items():
@@ -325,8 +326,8 @@ def main() -> None:
                 "gini_exposure": info["fairness"]["gini_exposure"],
                 "businesses_with_exposure": info["fairness"]["businesses_with_exposure"],
             })
-    pd.DataFrame(rows).to_csv(RESULTS_DIR / "method_comparison.csv", index=False)
-    pd.DataFrame(curve).to_csv(RESULTS_DIR / "cost_of_fairness.csv", index=False)
+    pd.DataFrame(rows).to_csv(RESULTS_DIR / "method_comparison.csv", index=False, lineterminator="\n")
+    pd.DataFrame(curve).to_csv(RESULTS_DIR / "cost_of_fairness.csv", index=False, lineterminator="\n")
 
     plot_cost_of_fairness(curve, methods, small_pub_share)
     plot_method_comparison(methods)
