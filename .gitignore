@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets / local config
+.env
+
+# Generated data (rebuild with: python -m src.generate_data)
+data/*.csv
+
+# Personal study notes (not part of the deliverable)
+docs/
