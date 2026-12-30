@@ -107,7 +107,11 @@ Pertinence graduée tirée des interactions simulées des jours 11 à 14 : 0 rie
 
 **Avec plus de temps :** un modèle d'apprentissage du classement (LambdaMART avec LightGBM) comparé au score simple avec des explications SHAP ; des intervalles de confiance par bootstrap sur les écarts de NDCG ; une analyse de sensibilité aux hypothèses du simulateur ; des suggestions « à découvrir » (zones et commerces à suivre).
 
-## 8. Reproductibilité
+## 8. Usage de l'IA
+
+Un assistant d'IA a servi d'outil d'apprentissage pour ce projet : explication de concepts (NDCG, indice de Gini, optimisation par montée par coordonnées), aide à la lecture et à la rédaction du code et des textes, et vérification de cohérence. Les choix finaux, les calculs et les résultats ont été relus et assumés par moi. L'assistant n'a pas construit le projet à ma place ; il a accompagné son apprentissage.
+
+## 9. Reproductibilité
 
 ```bash
 pip install -r requirements.txt
