@@ -1,0 +1,10 @@
+method,segment,ndcg10,recall10,n_user_days,small_business_exposure_share,gini_exposure,businesses_with_exposure
+chronologique,all,0.1509,0.0391,1200,0.3932,0.568,43
+chronologique,warm,0.1493,0.0386,1080,0.3932,0.568,43
+chronologique,cold,0.1649,0.0432,120,0.3932,0.568,43
+score_sans_plafond,all,0.2887,0.1016,1200,0.2458,0.7443,38
+score_sans_plafond,warm,0.2906,0.1029,1080,0.2458,0.7443,38
+score_sans_plafond,cold,0.2719,0.09,120,0.2458,0.7443,38
+score_plafond_2,all,0.2649,0.0814,1200,0.5713,0.3501,60
+score_plafond_2,warm,0.2663,0.0821,1080,0.5713,0.3501,60
+score_plafond_2,cold,0.2525,0.0758,120,0.5713,0.3501,60

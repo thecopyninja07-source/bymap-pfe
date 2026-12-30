@@ -1,0 +1,10 @@
+{
+  "weights": {
+    "distance": 0.323,
+    "interest": 0.328,
+    "recency": 0.005,
+    "popularity": 0.283,
+    "affinity": 0.062
+  },
+  "train_ndcg10": 0.3069
+}

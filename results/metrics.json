@@ -1,0 +1,172 @@
+{
+  "data": {
+    "zones": 3,
+    "users": 300,
+    "cold_users": 30,
+    "businesses": 60,
+    "small_businesses": 45,
+    "publications": 3000,
+    "train_days": "1-10",
+    "test_days": "11-14",
+    "small_business_publication_share": 0.374,
+    "small_business_candidate_share_days_11_14": 0.3707
+  },
+  "tuned_weights": {
+    "distance": 0.323,
+    "interest": 0.328,
+    "recency": 0.005,
+    "popularity": 0.283,
+    "affinity": 0.062
+  },
+  "tuning": {
+    "train_ndcg10_warm": 0.3069
+  },
+  "cold_weights": {
+    "distance": 0.35,
+    "interest": 0.25,
+    "recency": 0.2,
+    "popularity": 0.2
+  },
+  "methods": {
+    "chronologique": {
+      "cap": null,
+      "metrics": {
+        "all": {
+          "ndcg10": 0.1509,
+          "recall10": 0.0391,
+          "n_user_days": 1200
+        },
+        "warm": {
+          "ndcg10": 0.1493,
+          "recall10": 0.0386,
+          "n_user_days": 1080
+        },
+        "cold": {
+          "ndcg10": 0.1649,
+          "recall10": 0.0432,
+          "n_user_days": 120
+        }
+      },
+      "fairness": {
+        "small_business_exposure_share": 0.3932,
+        "gini_exposure": 0.568,
+        "businesses_with_exposure": 43,
+        "share_exposure_top5_businesses": 0.3151
+      }
+    },
+    "score_sans_plafond": {
+      "cap": null,
+      "metrics": {
+        "all": {
+          "ndcg10": 0.2887,
+          "recall10": 0.1016,
+          "n_user_days": 1200
+        },
+        "warm": {
+          "ndcg10": 0.2906,
+          "recall10": 0.1029,
+          "n_user_days": 1080
+        },
+        "cold": {
+          "ndcg10": 0.2719,
+          "recall10": 0.09,
+          "n_user_days": 120
+        }
+      },
+      "fairness": {
+        "small_business_exposure_share": 0.2458,
+        "gini_exposure": 0.7443,
+        "businesses_with_exposure": 38,
+        "share_exposure_top5_businesses": 0.5055
+      }
+    },
+    "score_plafond_2": {
+      "cap": 2,
+      "metrics": {
+        "all": {
+          "ndcg10": 0.2649,
+          "recall10": 0.0814,
+          "n_user_days": 1200
+        },
+        "warm": {
+          "ndcg10": 0.2663,
+          "recall10": 0.0821,
+          "n_user_days": 1080
+        },
+        "cold": {
+          "ndcg10": 0.2525,
+          "recall10": 0.0758,
+          "n_user_days": 120
+        }
+      },
+      "fairness": {
+        "small_business_exposure_share": 0.5713,
+        "gini_exposure": 0.3501,
+        "businesses_with_exposure": 60,
+        "share_exposure_top5_businesses": 0.2112
+      }
+    }
+  },
+  "cost_of_fairness": [
+    {
+      "cap": "sans",
+      "ndcg10_all": 0.2887,
+      "ndcg10_warm": 0.2906,
+      "ndcg10_cold": 0.2719,
+      "recall10_all": 0.1016,
+      "small_business_exposure_share": 0.2458,
+      "gini_exposure": 0.7443,
+      "businesses_with_exposure": 38
+    },
+    {
+      "cap": 5,
+      "ndcg10_all": 0.2855,
+      "ndcg10_warm": 0.2867,
+      "ndcg10_cold": 0.2746,
+      "recall10_all": 0.0981,
+      "small_business_exposure_share": 0.3957,
+      "gini_exposure": 0.5866,
+      "businesses_with_exposure": 53
+    },
+    {
+      "cap": 4,
+      "ndcg10_all": 0.2818,
+      "ndcg10_warm": 0.2828,
+      "ndcg10_cold": 0.272,
+      "recall10_all": 0.095,
+      "small_business_exposure_share": 0.456,
+      "gini_exposure": 0.5161,
+      "businesses_with_exposure": 59
+    },
+    {
+      "cap": 3,
+      "ndcg10_all": 0.2741,
+      "ndcg10_warm": 0.2755,
+      "ndcg10_cold": 0.2614,
+      "recall10_all": 0.0895,
+      "small_business_exposure_share": 0.5108,
+      "gini_exposure": 0.4454,
+      "businesses_with_exposure": 60
+    },
+    {
+      "cap": 2,
+      "ndcg10_all": 0.2649,
+      "ndcg10_warm": 0.2663,
+      "ndcg10_cold": 0.2525,
+      "recall10_all": 0.0814,
+      "small_business_exposure_share": 0.5713,
+      "gini_exposure": 0.3501,
+      "businesses_with_exposure": 60
+    },
+    {
+      "cap": 1,
+      "ndcg10_all": 0.2286,
+      "ndcg10_warm": 0.2295,
+      "ndcg10_cold": 0.2205,
+      "recall10_all": 0.0599,
+      "small_business_exposure_share": 0.6351,
+      "gini_exposure": 0.2401,
+      "businesses_with_exposure": 60
+    }
+  ]
+}
